@@ -20,6 +20,3 @@ I am a motivated and enthusiastic Computer Science student seeking opportunities
 - *JazzCash Application (OOAD):* Built using Object-Oriented Analysis and Design principles for transaction management and user authentication.
 - *Image Noise Reduction Project:* A digital image processing project that removes noise from images using filtering techniques.
 
-### 📫 Connect with me
-- 📧 Email: nawalbhattig@gmail.com
-- 📍 Lahore, Pakistan
